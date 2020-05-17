@@ -7,7 +7,7 @@ Features of MAPS include:
 
 - Chatting with patient
 - View sensor values AM and PM of the patient
-- Patient’s location
+- View patient’s location for better diagnosing
 - Add notes and prescriptions for a patient
 
 Firebase configuration has been changed in order to protect the data securely. No one who isn’t authenticated can change the database data. Only authenticated users can change the database. In order to change Firebase’s configuration in the “Database” page press on “Rule” after that change it to look like the figure below.
